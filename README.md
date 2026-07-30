@@ -1,2 +1,5 @@
 # ApnaCollage
-my name is maryam zahra and I am BCS Student
+my name is maryam zahra and
+<br>
+ I am BCS Student
+git
